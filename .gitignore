@@ -1,0 +1,18 @@
+# python notebook
+*.ipynb
+
+# files for experiment results
+figures/
+pickles/
+
+# data files
+matrix/
+
+# workspace files
+*.code-workspace
+
+# python cache files
+__pycache__/
+
+# DS_Store files
+*.DS_Store
